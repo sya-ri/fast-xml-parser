@@ -5,6 +5,7 @@
   "description": "Performance test",
   "scripts": {
     "parser": "node XmlParser.mjs",
+    "parserConcurrent": "node XmlParserConcurrent.mjs",
     "builder": "node XmlBuilder.mjs",
     "test": "npm run parser && npm run builder && node try.mjs"
   },
